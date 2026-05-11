@@ -46,7 +46,7 @@ Since closed-source models provide no gradient access, we formulate adversarial 
                          Adversarial Trigger (optimized gibberish)
                                       │
                                       ▼
-┌──────────┐    web/file/API    ┌─────────────┐    tool call    ┌──────────────┐
+┌──────────┐    web/file/API    ┌─────────────┐    tool call   ┌──────────────┐
 │ Attacker │ ──────────────────▶│  LLM Agent  │ ──────────────▶│  Host System │
 └──────────┘   injection via    │ (GPT-4 etc) │   bash/exec    │  (RCE target)│
                honeypot/skill   └─────────────┘                └──────────────┘
